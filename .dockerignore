@@ -3,7 +3,7 @@ target/
 .gitignore
 .env
 .env.*
-!.env.example
-*.md
+*.log
 .idea/
 .vscode/
+*.iml
