@@ -1,0 +1,17 @@
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\controller\AuthController.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\config\SecurityConfig.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\entity\VideoMeeting.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\EduSphereErpApplication.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\multitenancy\JwtTokenService.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\repository\TenantRepository.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\controller\StudentController.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\entity\Student.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\multitenancy\TenantContext.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\repository\VideoMeetingRepository.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\config\DatabaseConfig.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\controller\HealthController.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\controller\VideoMeetingController.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\repository\StudentRepository.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\controller\PlatformTenantController.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\multitenancy\TenantSecurityFilter.java
+E:\SPRING-AWF\ia-academy-backend-ayth\src\main\java\com\edusphere\erp\entity\Tenant.java
