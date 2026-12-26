@@ -15,6 +15,9 @@ spring:
   jackson:
     serialization:
       write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+      accept-empty-string-as-null-object: true
 
 server:
   port: ${PORT:8080}
@@ -24,3 +27,17 @@ logging:
     com.edusphere.erp: DEBUG
     org.springframework.web: INFO
     org.hibernate.SQL: DEBUG
+
+app:
+  jwt-secret: ${APP_JWT_SECRET:ia-academy-erp-signing-secret-2026-change-in-prod}
+
+livekit:
+  url: ${LIVEKIT_URL:}
+  api-key: ${LIVEKIT_API_KEY:}
+  api-secret: ${LIVEKIT_API_SECRET:}
+
+notifications:
+  resend-api-key: ${RESEND_API_KEY:}
+  email-from: ${EMAIL_FROM:}
+  whatsapp-access-token: ${WHATSAPP_ACCESS_TOKEN:}
+  whatsapp-phone-number-id: ${WHATSAPP_PHONE_NUMBER_ID:}
